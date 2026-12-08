@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dhyan-returns/portal",
+	"title": "Returns portal",
+	"category": "widgets",
+	"icon": "undo",
+	"description": "Lets customers look up an order and start or follow a return. Shows the same portal as the [dhyan_returns_portal] shortcode.",
+	"keywords": [ "returns", "refund", "exchange", "RMA", "withdrawal" ],
+	"textdomain": "dhyan-returns",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false
+	},
+	"editorScript": "dhyan-returns-portal-block-editor",
+	"editorStyle": "dhyan-returns-portal"
+}

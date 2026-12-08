@@ -1,0 +1,75 @@
+/* Dhyan Returns: WooCommerce → Returns and the order edit screen panel (loaded on those screens only). */
+.dhyan-returns-admin .dhyan-returns-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	background: #f6f7f7;
+	color: #1d2327;
+	line-height: 1.6;
+}
+.dhyan-returns-admin .dhyan-returns-status--requested { border-color: #996800; background: #fcf9e8; }
+.dhyan-returns-admin .dhyan-returns-status--approved,
+.dhyan-returns-admin .dhyan-returns-status--received { border-color: #2271b1; background: #f0f6fc; }
+.dhyan-returns-admin .dhyan-returns-status--completed { border-color: #00a32a; background: #edfaef; }
+.dhyan-returns-admin .dhyan-returns-status--rejected,
+.dhyan-returns-admin .dhyan-returns-status--cancelled { border-color: #8c8f94; }
+.dhyan-returns-admin .dhyan-returns-filters select { max-width: 12rem; }
+.dhyan-returns-admin .dhyan-returns-search-help { display: block; flex-basis: 100%; margin-top: 2px; text-align: right; }
+.dhyan-returns-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr); gap: 0 24px; }
+.dhyan-returns-details th { width: 11rem; }
+.dhyan-returns-muted { color: #50575e; }
+.dhyan-returns-comment { margin: 4px 0 0; }
+.dhyan-returns-history { margin: 0 0 0 1.5em; }
+.dhyan-returns-history__entry { margin-bottom: 12px; }
+.dhyan-returns-history__meta,
+.dhyan-returns-history__title { margin: 0; }
+.dhyan-returns-history__body { margin: 4px 0 0; padding-left: 10px; border-left: 3px solid #c3c4c7; white-space: normal; }
+.dhyan-returns-action { margin: 0 0 16px; padding: 12px 16px; border: 1px solid #c3c4c7; background: #fff; }
+.dhyan-returns-action h3 { margin: 0 0 8px; }
+.dhyan-returns-action label { display: block; margin-bottom: 4px; font-weight: 600; }
+.dhyan-returns-action input[type="checkbox"] + label { display: inline; font-weight: 400; }
+.dhyan-returns-action .description { display: block; }
+.dhyan-returns-action--money { border-left: 4px solid #2271b1; }
+.dhyan-returns-refund-line { margin: 0 0 12px; padding: 8px 12px; border: 1px solid #dcdcde; }
+.dhyan-returns-refund-line legend { padding: 0 4px; font-weight: 600; }
+.dhyan-returns-required,
+.dhyan-returns-field-error { color: #b32d2e; }
+.dhyan-returns-field-error { display: block; font-weight: 600; }
+.dhyan-returns-field-error::before { content: "! "; }
+.dhyan-returns-field--error input,
+.dhyan-returns-field--error textarea { border-color: #b32d2e; }
+.dhyan-returns-error-summary ul { margin: 0 0 8px 1.5em; list-style: disc; }
+.dhyan-returns-order-panel__table { margin-top: 4px; }
+.dhyan-returns-order-panel .dhyan-returns-order-panel__table th,
+.dhyan-returns-order-panel .dhyan-returns-order-panel__table td { vertical-align: middle; }
+.dhyan-returns-order-panel__table th[scope="row"] { font-weight: 600; }
+.dhyan-returns-order-panel__more { margin: 8px 0 0; }
+.dhyan-returns-glance { margin: 12px 0 8px; padding: 8px 16px; border: 1px solid #c3c4c7; background: #fff; }
+.dhyan-returns-glance__title { margin: 0 0 4px; font-size: 14px; }
+.dhyan-returns-glance__subtitle { margin: 8px 0 4px; font-size: 13px; }
+.dhyan-returns-glance__period { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 8px; }
+.dhyan-returns-glance__period label { font-weight: 600; }
+.dhyan-returns-glance ul,
+.dhyan-returns-glance ol { margin: 0 0 4px 1.5em; }
+.dhyan-returns-glance ul { list-style: disc; }
+.dhyan-returns-glance li { margin-bottom: 2px; }
+.dhyan-returns-intro { max-width: 60em; }
+.dhyan-returns-withdrawal-form { max-width: 60em; }
+.dhyan-returns-withdrawal-form h2 { margin: 0 0 8px; font-size: 1.1em; }
+.dhyan-returns-withdrawal-items { margin-bottom: 16px; }
+.dhyan-returns-withdrawals tbody th,
+.dhyan-returns-withdrawals tbody td,
+.dhyan-returns-withdrawal-items tbody th,
+.dhyan-returns-withdrawal-items tbody td { vertical-align: middle; }
+.dhyan-returns-withdrawal-items th[scope="row"] label { margin: 0; }
+.dhyan-returns-withdrawal-items td .description { display: inline; margin-left: 6px; }
+.dhyan-returns-recorded .dhyan-returns-status,
+.dhyan-returns-withdrawals .dhyan-returns-status { margin-left: 4px; }
+.dhyan-returns-pagination { margin: 12px 0; }
+.dhyan-returns-order-panel__withdrawal { margin: 0 0 8px; padding: 8px 12px; border-left: 4px solid #996800; background: #fcf9e8; }
+@media screen and (max-width: 782px) {
+	.dhyan-returns-layout { display: block; }
+	.dhyan-returns-details th { width: auto; }
+	.dhyan-returns-admin .dhyan-returns-filters select { max-width: none; }
+}

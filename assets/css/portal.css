@@ -1,0 +1,221 @@
+/* Dhyan Returns portal. Mobile first; every rule is scoped under .dhyan-returns; colours and fonts come from the theme. */
+.dhyan-returns {
+	--dhyan-returns-gap: 1rem;
+	--dhyan-returns-border: rgba(0, 0, 0, 0.2);
+	--dhyan-returns-error: #b32d2e;
+	max-width: 48rem;
+}
+
+.dhyan-returns *,
+.dhyan-returns *::before,
+.dhyan-returns *::after {
+	box-sizing: border-box;
+}
+
+.dhyan-returns .dhyan-returns-title {
+	margin: 0 0 0.5rem;
+}
+
+.dhyan-returns .dhyan-returns-subtitle {
+	margin: 1.5rem 0 0.5rem;
+}
+
+.dhyan-returns .dhyan-returns-meta,
+.dhyan-returns .dhyan-returns-help {
+	margin: 0 0 var(--dhyan-returns-gap);
+}
+
+.dhyan-returns .dhyan-returns-notice,
+.dhyan-returns .dhyan-returns-error-summary {
+	margin: 0 0 var(--dhyan-returns-gap);
+}
+
+.dhyan-returns .dhyan-returns-error-summary ul {
+	margin: 0.25rem 0 0 1.25rem;
+	padding: 0;
+}
+
+.dhyan-returns .dhyan-returns-error-summary a {
+	text-decoration: underline;
+}
+
+.dhyan-returns .dhyan-returns-form label,
+.dhyan-returns .dhyan-returns-resolutions legend {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.25rem;
+}
+
+.dhyan-returns .dhyan-returns-form input[type="text"],
+.dhyan-returns .dhyan-returns-form input[type="email"],
+.dhyan-returns .dhyan-returns-form input[type="number"],
+.dhyan-returns .dhyan-returns-form select,
+.dhyan-returns .dhyan-returns-form textarea {
+	width: 100%;
+	min-height: 44px;
+	font-size: 1rem;
+}
+
+.dhyan-returns .dhyan-returns-form input[type="number"] {
+	max-width: 8rem;
+}
+
+.dhyan-returns .dhyan-returns-item,
+.dhyan-returns .dhyan-returns-resolutions {
+	border: 1px solid var(--dhyan-returns-border);
+	border-radius: 4px;
+	margin: 0 0 var(--dhyan-returns-gap);
+	padding: 0.75rem var(--dhyan-returns-gap);
+	min-width: 0;
+}
+
+.dhyan-returns .dhyan-returns-item legend {
+	font-weight: 600;
+	padding: 0 0.25rem;
+}
+
+.dhyan-returns .dhyan-returns-item__ordered {
+	font-weight: 400;
+}
+
+.dhyan-returns .dhyan-returns-field {
+	margin: 0 0 0.75rem;
+}
+
+.dhyan-returns .dhyan-returns-choice {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	min-height: 44px;
+	margin: 0;
+}
+
+.dhyan-returns .dhyan-returns-choice input {
+	width: 1.25rem;
+	height: 1.25rem;
+	margin: 0;
+	flex: none;
+}
+
+.dhyan-returns .dhyan-returns-choice label {
+	font-weight: 400;
+	margin: 0;
+	padding: 0.5rem 0;
+	cursor: pointer;
+}
+
+/* An outcome description added by an extension (since 1.1.0): its own line, under the label. */
+.dhyan-returns .dhyan-returns-choice:has(.dhyan-returns-choice__description) {
+	flex-wrap: wrap;
+}
+
+.dhyan-returns .dhyan-returns-choice__description {
+	flex-basis: 100%;
+	margin: -0.5rem 0 0.5rem 1.75rem;
+	font-size: 0.875em;
+}
+
+/* Errors: a border and a text message, never colour alone. */
+.dhyan-returns .dhyan-returns-field--error input,
+.dhyan-returns .dhyan-returns-field--error select,
+.dhyan-returns .dhyan-returns-field--error textarea,
+.dhyan-returns fieldset.dhyan-returns-field--error {
+	border: 2px solid var(--dhyan-returns-error);
+}
+
+.dhyan-returns .dhyan-returns-field-error {
+	display: block;
+	margin-top: 0.25rem;
+	color: var(--dhyan-returns-error);
+	font-weight: 600;
+}
+
+.dhyan-returns .dhyan-returns-field-error::before {
+	content: "! ";
+}
+
+.dhyan-returns .dhyan-returns-button,
+.dhyan-returns .dhyan-returns-actions button {
+	min-height: 44px;
+	min-width: 44px;
+	padding: 0.625rem 1.25rem;
+}
+
+.dhyan-returns .dhyan-returns-actions {
+	margin: var(--dhyan-returns-gap) 0;
+}
+
+.dhyan-returns a:focus-visible,
+.dhyan-returns button:focus-visible,
+.dhyan-returns input:focus-visible,
+.dhyan-returns select:focus-visible,
+.dhyan-returns textarea:focus-visible,
+.dhyan-returns .dhyan-returns-error-summary:focus {
+	outline: 3px solid currentColor;
+	outline-offset: 2px;
+}
+
+.dhyan-returns .dhyan-returns-blocked,
+.dhyan-returns .dhyan-returns-requests,
+.dhyan-returns .dhyan-returns-orders {
+	margin: 0 0 var(--dhyan-returns-gap);
+	padding: 0;
+	list-style: none;
+}
+
+.dhyan-returns .dhyan-returns-blocked li,
+.dhyan-returns .dhyan-returns-requests li,
+.dhyan-returns .dhyan-returns-orders li {
+	padding: 0.5rem 0;
+	border-bottom: 1px solid var(--dhyan-returns-border);
+}
+
+.dhyan-returns .dhyan-returns-orders li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+}
+
+.dhyan-returns .dhyan-returns-status {
+	font-weight: 600;
+}
+
+.dhyan-returns .dhyan-returns-summary {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 0.25rem 1rem;
+	margin: 0 0 var(--dhyan-returns-gap);
+}
+
+.dhyan-returns .dhyan-returns-summary dt {
+	font-weight: 600;
+}
+
+.dhyan-returns .dhyan-returns-summary dd {
+	margin: 0;
+}
+
+.dhyan-returns .dhyan-returns-comment,
+.dhyan-returns .dhyan-returns-address {
+	white-space: pre-line;
+	margin: 0.25rem 0 0;
+	font-style: normal;
+}
+
+.dhyan-returns .dhyan-returns-instructions,
+.dhyan-returns .dhyan-returns-messages {
+	margin: var(--dhyan-returns-gap) 0;
+}
+
+.dhyan-returns .dhyan-returns-end-session,
+.dhyan-returns .dhyan-returns-cancel {
+	margin-top: 1.5rem;
+}
+
+@media (min-width: 40em) {
+	.dhyan-returns .dhyan-returns-item {
+		padding: 1rem 1.25rem;
+	}
+}

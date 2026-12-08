@@ -1,0 +1,76 @@
+<wpml-config>
+	<!--
+		Texts the merchant types that customers read, for WPML String Translation
+		and Polylang (both read this file; it runs no code). Plugin texts are
+		translated with the dhyan-returns text domain instead.
+		- Returns settings (option dhyan_returns_settings): the final-sale notice,
+		  the return instructions, the return address and the reason labels.
+		- The customer emails (WooCommerce stores each email's settings in
+		  woocommerce_<email id>_settings): subject, heading and additional content,
+		  and the withdrawal subject and heading of the six emails that have them.
+	-->
+	<admin-texts>
+		<key name="dhyan_returns_settings">
+			<key name="final_sale_notice_text" />
+			<key name="return_instructions" />
+			<key name="return_address" />
+			<key name="reasons">
+				<key name="*">
+					<key name="label" />
+				</key>
+			</key>
+		</key>
+		<key name="woocommerce_dhyan_returns_customer_request_received_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_dhyan_returns_customer_request_approved_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="subject_withdrawal" />
+			<key name="heading_withdrawal" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_dhyan_returns_customer_request_rejected_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="subject_withdrawal" />
+			<key name="heading_withdrawal" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_dhyan_returns_customer_refund_issued_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="subject_withdrawal" />
+			<key name="heading_withdrawal" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_dhyan_returns_customer_store_credit_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="subject_withdrawal" />
+			<key name="heading_withdrawal" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_dhyan_returns_customer_request_completed_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="subject_withdrawal" />
+			<key name="heading_withdrawal" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_dhyan_returns_customer_request_cancelled_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="subject_withdrawal" />
+			<key name="heading_withdrawal" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_dhyan_returns_customer_access_link_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+	</admin-texts>
+</wpml-config>
